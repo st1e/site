@@ -1,199 +1,105 @@
 ﻿<!DOCTYPE html>
-
 <html lang="ru">
-<head>
-    <meta charset="utf-8"/>
-    <title> Гадания онлайн. Gekata - магия помощи. </title>
+	<head>
+		<meta charset="utf-8"/>
+				<title>Гадания онлайн. Hecate — магия помощи</title>
 
-	<style>
-		header
-		{
-			background-image: url("images/img4.png");
-			background-repeat: no-repeat;
-			background-size: cover;
-			background-position: center;
-			height: 100px;
+			<link rel="stylesheet" href="style.css"/>
+			</head>
+	<body>
+		<header>
+			<a href="index.html">
+				<img src="images/logo3.png" class="logo" alt="Логотип Hecate"/>
+			</a>
+			<a href="booking.html" class="h-btn" target="content">Записаться на сеанс</a>
+		</header>
 
-			display: flex;
-			align-items: center;
-			justify-content: space-between;
-			padding: 0 30px;
-		}
+		<nav>
+			<ul>
+				<li>
+					<a href="uslugi.html" target="content">Услуги</a>
+				</li>
 
-		.logo-link
-		{
-			display: flex;
-			align-items: center;
-		}
+				<li>
+					<a href="master.html" target="content">Мастера</a>
+				</li>
 
-		.logotype
-		{
-			height: 150px;
-			width: auto;
-		}
-		
-		.logotype:hover 
-		{
-			transform: scale(1.1); 
-		}
+				<li>
+					<button type="button">Быстрый разбор</button>
 
-		body
-		{
-			background-color: #141414;
-		}
-
-		.container {
-		display: flex;
-		gap: 20px;
-		}
-
-		main {
-			flex:1;
-			background-color:#b3aac4;
-			margin: 15px;
-			padding: 15px;
-			border-radius: 8px;
-		}
-
-		aside {
-			width: 300px;
-		}
-
-		.btn 
-		{
-			color: #c2bfd2;
-			background-color: rgba(20, 20, 20, 0.75);
-			border: 1px solid #4c4370; 
-			padding: 10px 20px;
-			border-radius: 6px;
-			text-decoration: none;
-		}
-		
-		.btn:hover 
-		{
-			 background-color: #655d85; 
-		}
-
-		.card-btn {
-			color: #433648;
-			
-			border: 1px solid #4c4370; 
-			padding: 10px 20px;
-			border-radius: 6px;
-			text-decoration: none;
-		}
-
-		nav a 
-		{
-			color:#c2bfd2 ; 
-			text-decoration: none;
-		}
-
-		nav a:hover 
-		{
-			color: ;
-		}
-		
-		nav 
-		{
-			color: #c2bfd2;
-			background-color: #2b273a;
-			decoration: flex;
-			flex-direction:column;
-			border-radius: 10px;
-			
-		}
-
-		.serv {
-			margin: 40px auto;
-			padding: 0 20;
-			gap: 20px;
-			flex-wrap: wrap;
-			justify-content: center;
-		}
-
-		.card {
-			background-color: ;
-			border: 1px solid;
-			border-radius: 8px;
-			padding: 30px;
-			width: 300px;
-			text-align: left;
-		}
-
-		footer {
-			background-color: #121113;
-			color: #433648;
-		}
-	</style>
-</head>
-<body>
-	<header>
-		<a href="index.html" class="logo-link">
-			<img src="images/logo.png" class="logotype" alt="Gekata"/>
-		</a>
-		<a href="" class="btn"> Записаться на сеанс </a>
-	</header>
-
-<div class="container">	
-	<aside>
-			<nav>
-				<p>Быстрые гадания</p>
 					<ul>
 						<li>
-							<a href="">Да или Нет </a>
+							<a href="yesOrNo.html" target="content">Да или Нет</a>
 						</li>
 						<li>
-							<a href="">Гороскоп </a>
+							<a href="numerology.html" target="content">Нумерологический разбор</a>
 						</li>
 						<li>
-							<a href="">Анализ судьбы по дате рождения </a>
+							<a href="horoscope.html" target="content">Гороскоп</a>
 						</li>
 					</ul>
+				</li>
+
+				<li>
+					<a href="review.html" target="content">Отзывы</a>
+				</li>
+			</ul>
+		</nav>
+
+		<main>
+			<iframe src="home.html" name="content">
+			</iframe>
+		</main>
+
+		<footer>
+			<div class="footer-container">
 				
-				<a href=""> Оставить отзыв </a>
+				<div class="footer-col">
+					<h4>Контакты</h4>
+					<p>
+						<a href="tel:88005553535" class="footer-phone">8 (800) 555-35-35</a>
+					</p>
+					<p>Санкт-Петербург: пр. Науки, 21т</p>
+					<p>Москва: Безымянный пр., 6</p>
+				</div>
+
 				
-			</nav>
-	</aside>
-	
-	<main>
-		<section>
-			<h1> Наши услуги </h1>
-			<p> Мы объединяем психологию и магию, чтобы помочь вам разобраться в себе и найти верный путь. </p>
-		</section>
+				<div class="footer-col">
+					<h4>Навигация</h4>
+					<ul class="footer-links">
+						<li>
+							<a href="uslugi.html" target="content">Услуги</a>
+						</li>
+						<li>
+							<a href="master.html" target="content">Мастера</a>
+						</li>
+						<li>
+							<a href="review.html" target="content">Отзывы</a>
+						</li>
+					</ul>
+				</div>
 
-		<div class="serv">
-			<div class="card">
-				<h3> Название </h3>
-				<p> Краткое описание </p>
-				<a href="" class="card-btn"> Подробнее </a>
+				
+				<div class="footer-col">
+					<h4>Мы на связи</h4>
+					<ul class="footer-links">
+						<li>
+							<a href="#" target="_blank">MAX</a>
+						</li>
+						<li>
+							<a href="#" target="_blank">Telegram</a>
+						</li>
+						<li>
+							<a href="#" target="_blank">ВКонтакте</a>
+						</li>
+					</ul>
+				</div>
 			</div>
 
-			<div class="card">
-				<h3> Название </h3>
-				<p> Краткое описание </p>
-				<a href="" class="card-btn"> Подробнее </a>
-			</div>
-
-			<div class="card">
-				<h3> Название </h3>
-				<p> Краткое описание </p>
-				<a href="" class="card-btn"> Подробнее </a>
-			</div>
 			
-			<div class="card">
-				<h3> Название </h3>
-				<p> Краткое описание </p>
-				<a href="" class="card-btn"> Подробнее </a>
+			<div class="footer-bottom">
+				<p>&copy; 2026 ООО «Геката». Все права защищены.</p>
 			</div>
-		</div>
-	</main>
-</div>	
-
-	<footer>
-		<p> пр. Науки, 21т, Санкт-Петербург <br> Безымянный пр., 6, Москва <br> Телефон: 8 (800) 555 35 35 </p>
-
-		<p>ООО «Геката» </p>
-	</footer>
-</body>
+		</footer>
+	</body>
 </html>
