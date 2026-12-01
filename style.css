@@ -29,9 +29,13 @@ padding: 0 30px;
 
 }
 
-header .logo {
+.logo {
 width: auto;
 height: 70px;
+}
+
+.logo:hover {
+transform: scale(1.05);
 }
 
 .h-btn {
@@ -44,6 +48,9 @@ border-radius: 6px;
 font-size: 15px;
 }
 
+.h-btn:hover {
+background-color: #b6a3d2;
+}
 
 nav {
 padding: 10px 0;
@@ -106,12 +113,17 @@ font-size: 16px;
 text-decoration: none;
 }
 
+nav a:hover {
+transform: scale(1.07);
+}
+
 nav > ul > li ul a:hover {
 color: #513285;
 background-color: rgba(229, 218, 255, 0.75);
+border-radius: 3px;
 }
 
-nav > ul > li > button {
+nav button {
 padding: 5px 10px;
 border: none;
 background-color: transparent;
@@ -120,6 +132,9 @@ font-size: 16px;
 cursor: pointer;
 }
 
+nav button:hover {
+transform: scale(1.07);
+}
 
 main {
 width: 80%;

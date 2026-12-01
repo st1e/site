@@ -7,6 +7,41 @@
 		<link rel="stylesheet" href=""/>
 	</head>
 	<body>
-		<p> here you can book a session </p>
+		<main>
+			<p>После отправки формы, в тот же день оператор свяжется с вами для уточнения записи.</p>
+			
+			<form>
+				<fieldset>
+					<legend>Ваши данные</legend>
+
+					<label for="fam">Фамилия</label>
+					<input type="text" id="fam" name="fam" required="required"/>
+					
+					<label for="imya">Имя</label>
+					<input type="text" id="imya" name="imya" required="required"/>
+
+					<label for="email">Электронная почта</label>
+					<input type="email" id="email" name="email"/>
+
+					<label for="phone">Номер телефона</label>
+					<input type="tel" id="phone" name="tel" required="required"/>
+				</fieldset>
+
+				<fieldset>
+					<legend>Параметры записи</legend>
+
+					<label for="city">Город</label>
+					<select id="city" name="city" required="required">
+						<option value="msk">Москва</option>
+						<option value="spb">Санкт-Петербург</option>
+					</select>
+					
+					<label for="add">Примечания</label>
+					<textarea rows="3" cols="50" id="add" name="add"></textarea>
+				</fieldset>
+
+				<button type="submit">Отправить</button>
+			</form>
+		</main>
 	</body>
 </html>

@@ -1,6 +1,4 @@
 ﻿
-/* Общие настройки */
-
 * {
     box-sizing: border-box;
     font-family: Arial, sans-serif;
@@ -19,7 +17,7 @@ main {
     padding: 35px 40px;
 }
 
-/* Приветственный блок */
+
 
 .welcome {
     padding: 60px 45px;
@@ -61,7 +59,7 @@ main {
     background-color: #b6a3d2;
 }
 
-/* Общие настройки секций */
+
 
 .directions,
 .advantages,
@@ -85,7 +83,7 @@ main h3 {
     color: #61597f;
 }
 
-/* Направления */
+
 
 .directions {
     display: flex;
@@ -116,7 +114,7 @@ main h3 {
     line-height: 1.6;
 }
 
-/* Преимущества */
+
 
 .advantages {
     display: flex;
@@ -141,7 +139,7 @@ main h3 {
     margin-top: 0;
 }
 
-/* Быстрые разборы */
+
 
 .quick-readings p {
     line-height: 1.6;
@@ -165,7 +163,7 @@ main h3 {
     text-decoration: underline;
 }
 
-/* Заключительный блок */
+
 
 .invitation {
     padding: 45px 35px;
