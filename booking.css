@@ -1,0 +1,56 @@
+﻿
+* {
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+margin: 0;
+background-color: #f3f0f6;
+color: #302943;
+}
+
+main {
+width: 100%;
+max-width: 1200px;
+margin: 0 auto;
+padding: 35px 40px;
+}
+
+form {
+display: flex;
+flex-direction: column;
+
+background-color: ;
+
+padding: 60px 45px;
+margin-bottom: 35px;
+
+}
+
+fieldset {
+display: flex;
+flex-direction: column;
+
+padding: 10px;
+border-radius: 12px;
+margin: 10px;
+
+background-color: ;
+}
+
+button {
+border: none;
+border-radius: 6px;
+padding: 10px;
+
+background-color: #a18ac4;
+color: #fff;
+
+font-size: 16px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #b6a3d2;
+}

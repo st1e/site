@@ -83,11 +83,13 @@ list-style: none;
 margin: 0;
 padding: 5px 0px;
 min-width: 150px;
+
 background-color: #fff;
 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+
 z-index: 10;
 border-radius: 3px;
-
+overflow: hidden;
 display: none;
 }
 
@@ -97,7 +99,7 @@ display: block;
 
 nav > ul > li ul a {
 display: block;
-padding: 3px 7px;
+padding: 3px 10px;
 
 color: #302943;
 text-decoration: none;
@@ -118,8 +120,8 @@ transform: scale(1.07);
 }
 
 nav > ul > li ul a:hover {
-color: #513285;
-background-color: rgba(229, 218, 255, 0.75);
+color: #61597f;
+background-color: #f3f0f6;
 border-radius: 3px;
 }
 

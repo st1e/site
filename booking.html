@@ -4,21 +4,21 @@
 		<meta charset="utf-8"/>
 		<title>Гадания онлайн. Hecate — магия помощи</title>
 
-		<link rel="stylesheet" href=""/>
+		<link rel="stylesheet" href="booking.css"/>
 	</head>
 	<body>
 		<main>
 			<p>После отправки формы, в тот же день оператор свяжется с вами для уточнения записи.</p>
 			
-			<form>
+			<form method="POST">
 				<fieldset>
 					<legend>Ваши данные</legend>
 
 					<label for="fam">Фамилия</label>
 					<input type="text" id="fam" name="fam" required="required"/>
 					
-					<label for="imya">Имя</label>
-					<input type="text" id="imya" name="imya" required="required"/>
+					<label for="name">Имя</label>
+					<input type="text" id="name" name="name" required="required"/>
 
 					<label for="email">Электронная почта</label>
 					<input type="email" id="email" name="email"/>
@@ -35,7 +35,15 @@
 						<option value="msk">Москва</option>
 						<option value="spb">Санкт-Петербург</option>
 					</select>
-					
+
+					<label for="service">Услуга</label>
+					<select id="service" name="service" required="required">
+						<option value="taro">Расклад на картах Таро</option>
+						<option value="astr">Астрологический разбор</option>
+						<option value="num">Нумерологический портрет</option>
+						<option value="cmpx">Комплексный сеанс «Эзотерика + Психология»</option>
+					</select>
+
 					<label for="add">Примечания</label>
 					<textarea rows="3" cols="50" id="add" name="add"></textarea>
 				</fieldset>
