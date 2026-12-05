@@ -2,11 +2,50 @@
 <html lang="ru">
 	<head>
 		<meta charset="utf-8"/>
-		<title>Гадания онлайн. Hecate — магия помощи</title>
+		<title>Hecate - Запись на сеанс</title>
 
 		<link rel="stylesheet" href="booking.css"/>
 	</head>
 	<body>
+		<header>
+			<a href="index.html">
+				<img src="images/logo3.png" class="logo" alt="Логотип Hecate"/>
+			</a>
+			<a href="booking.html" class="h-btn">Записаться на сеанс</a>
+		</header>
+
+		<nav>
+			<ul>
+				<li>
+					<a href="uslugi.html">Услуги</a>
+				</li>
+
+				<li>
+					<a href="master.html">Мастера</a>
+				</li>
+
+				<li>
+					<button type="button">Быстрый разбор</button>
+
+					<ul>
+						<li>
+							<a href="yesOrNo.html">Да или Нет</a>
+						</li>
+						<li>
+							<a href="numerology.html">Нумерологический разбор</a>
+						</li>
+						<li>
+							<a href="horoscope.html">Гороскоп</a>
+						</li>
+					</ul>
+				</li>
+
+				<li>
+					<a href="review.html">Отзывы</a>
+				</li>
+			</ul>
+		</nav>
+		
 		<main>
 			<p>После отправки формы, в тот же день оператор свяжется с вами для уточнения записи.</p>
 			
@@ -44,12 +83,75 @@
 						<option value="cmpx">Комплексный сеанс «Эзотерика + Психология»</option>
 					</select>
 
+					<div class="datetime-row">
+						<div class="field-col">
+							<label for="date">Желаемая дата</label>
+							<input type="date" id="date" name="date" required="required"/>
+						</div>
+
+						<div class="field-col">
+							<label for="time">Желаемое время</label>
+							<input type="time" id="time" name="time" min="10:00" max="18:00" required="required"/>
+						</div>
+					</div>
+					
 					<label for="add">Примечания</label>
 					<textarea rows="3" cols="50" id="add" name="add"></textarea>
 				</fieldset>
 
-				<button type="submit">Отправить</button>
+				<button type="submit" class="submit">Отправить</button>
 			</form>
 		</main>
+
+		<footer>
+			<div class="footer-container">
+
+				<div class="footer-col">
+					<h4>Контакты</h4>
+					<p>
+						<a href="tel:88005553535" class="footer-phone">8 (800) 555-35-35</a>
+					</p>
+					<p>Санкт-Петербург: пр. Науки, 21т</p>
+					<p>Москва: Безымянный пр., 6</p>
+				</div>
+
+
+				<div class="footer-col">
+					<h4>Навигация</h4>
+					<ul class="footer-links">
+						<li>
+							<a href="uslugi.html">Услуги</a>
+						</li>
+						<li>
+							<a href="master.html">Мастера</a>
+						</li>
+						<li>
+							<a href="review.html">Отзывы</a>
+						</li>
+					</ul>
+				</div>
+
+
+				<div class="footer-col">
+					<h4>Мы на связи</h4>
+					<ul class="footer-links">
+						<li>
+							<a href="#">MAX</a>
+						</li>
+						<li>
+							<a href="#">Telegram</a>
+						</li>
+						<li>
+							<a href="#">ВКонтакте</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+
+
+			<div class="footer-bottom">
+				<p>&copy; 2026 ООО «Геката». Все права защищены.</p>
+			</div>
+		</footer>
 	</body>
 </html>

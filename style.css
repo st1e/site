@@ -1,17 +1,21 @@
 ﻿* {
-    box-sizing: border-box;
-
-    font-family: Arial, sans-serif;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
 }
 
 
 body {
+background-color: #faf9fc;
+color: #29243d;
+
 margin: 0;
 min-height: 100vh;
+
 display: flex;
 flex-direction: column;
 }
 
+/* ШАПКА*/
 
 header {
 width: 100%;
@@ -32,6 +36,8 @@ padding: 0 30px;
 .logo {
 width: auto;
 height: 70px;
+
+transition: transform 0.2s ease;
 }
 
 .logo:hover {
@@ -46,11 +52,15 @@ color: #fff;
 text-decoration: none;
 border-radius: 6px;
 font-size: 15px;
+
+transition: background-color 0.2s ease;
 }
 
 .h-btn:hover {
-background-color: #b6a3d2;
+background-color: #7c68a8;
 }
+
+/*НАВИГАЦИЯ*/
 
 nav {
 padding: 10px 0;
@@ -104,6 +114,8 @@ padding: 3px 10px;
 color: #302943;
 text-decoration: none;
 font-size: 15px;
+
+transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 nav a {
@@ -113,6 +125,8 @@ padding: 3px 7px;
 color: #fff;
 font-size: 16px;
 text-decoration: none;
+
+transition: transform 0.2s ease;
 }
 
 nav a:hover {
@@ -128,30 +142,256 @@ border-radius: 3px;
 nav button {
 padding: 5px 10px;
 border: none;
+
 background-color: transparent;
 color: #fff;
 font-size: 16px;
+
 cursor: pointer;
+transition: transform 0.2s ease;
 }
 
 nav button:hover {
 transform: scale(1.07);
 }
 
+/*МЭЙН*/
+
 main {
 width: 80%;
-min-height: 500px;
+max-width: 1200px;
 margin: 0 auto;
+padding: 40px 20px;
 
 flex: 1;
 }
 
-main iframe {
-width: 100%;
-min-height: 705px;
-border: none;
+main h2 {
+margin-top: 0;
+margin-bottom: 30px;
+color: #29243d;
+text-align: center;
+font-size: 28px;
 }
 
+main h3 {
+color: #463d66;
+margin-bottom: 12px;
+}
+
+/*ПРИВЕТСТВИЕ*/
+
+.welcome {
+padding: 60px 45px;
+margin-bottom: 40px;
+
+background: linear-gradient(135deg, #f3f0f8 0%, #e6dff2 100%);
+border: 1px solid #dcd3eb;
+border-radius: 16px;
+box-shadow: 0 8px 24px rgba(41, 36, 61, 0.04);
+
+text-align: center;
+}
+
+.welcome h1 {
+margin-top: 0;
+margin-bottom: 20px;
+
+font-size: 34px;
+color: #29243d;
+}
+
+.welcome p {
+max-width: 800px;
+margin: 0 auto 30px;
+
+line-height: 1.7;
+font-size: 16px;
+color: #4a4363;
+}
+
+.welcome a,
+.invitation a {
+display: inline-block;
+padding: 14px 32px;
+
+background-color: #7c68a8;
+color: #fff;
+font-size: 16px;
+font-weight: bold;
+text-decoration: none;
+border-radius: 8px;
+
+transition: background-color 0.2s ease;
+}
+
+.welcome a:hover,
+.invitation a:hover {
+background-color: #61597f;
+}
+
+
+
+.directions,
+.advantages,
+.quick-readings {
+padding: 35px;
+margin-bottom: 40px;
+
+background-color: #fff;
+border-radius: 16px;
+box-shadow: 0 4px 20px rgba(41, 36, 61, 0.04);
+}
+
+/*НАПРВЛЕНИЯ РАБОТЫ*/
+
+.directions {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 24px;
+}
+
+.directions h2 {
+width: 100%;
+margin-bottom: 10px;
+}
+
+.direction {
+flex: 1 1 45%;
+padding: 24px;
+
+background-color: #f7f5fb;
+border-left: 4px solid #a18ac4;
+border-radius: 10px;
+
+transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.direction:hover {
+transform: translateY(-3px);
+box-shadow: 0 6px 16px rgba(97, 89, 127, 0.12);
+}
+
+
+.direction h3 {
+margin-top: 0;
+font-size: 21px;
+}
+
+.direction p,
+.advantage p {
+line-height: 1.6;
+color: #4a4363;
+margin-bottom: 0;
+}
+
+/*ПРЕДСТАВЛЕНИЕ*/
+
+.advantages {
+display: flex;
+flex-wrap: wrap;
+gap: 24px;
+}
+
+.advantages h2 {
+width: 100%;
+margin-bottom: 10px;
+}
+
+.advantage {
+flex: 1 1 45%;
+padding: 24px;
+
+background-color: #f7f5fb;;
+border-left: 4px solid #61597f;
+border-radius: 10px;
+}
+
+.advantage h3 {
+margin-top: 0;
+font-size: 19px;
+}
+
+
+/*НЕ ЗНАЕШЬ С ЧЕГО НАЧАТЬ*/
+
+.quick-readings {
+ background-color: #f3f0f8;
+ border: 1px solid #e2daf0;
+}
+
+.quick-readings p {
+max-width: 700px;
+margin: 0 auto 25px;
+
+line-height: 1.6;
+text-align: center;
+color: #4a4363;
+}
+
+.quick-readings ul {   
+list-style: none;
+text-align: center;
+margin: 0;
+padding: 0;
+
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.quick-readings li {
+margin-bottom: 0px;
+}
+
+.quick-readings a {
+display: inline-block;
+
+padding: 12px 24px;
+background-color: #fff;
+color: #61597f;
+border: 2px solid #a18ac4;
+text-decoration: none;
+border-radius: 8px;
+font-size: 15px;
+font-weight: bold;
+
+transition: all 0.2s ease;
+}
+
+.quick-readings a:hover {
+background-color: #a18ac4;
+color: #ffffff;
+}
+
+
+/*ПРИГЛАШЕНИЕ*/
+
+.invitation {
+padding: 50px 35px;
+margin-bottom: 20px;
+
+background: linear-gradient(135deg, #3c3459 0%, #29243d 100%);
+border-radius: 16px;
+text-align: center;
+color: #fff;
+}
+
+.invitation h2 {
+color: #fff;
+margin-bottom: 16px;
+}
+
+.invitation p {
+max-width: 750px;
+margin: 0 auto 30px;
+line-height: 1.7;
+color: #dcd5f0;
+}
+
+/*ПОДВАЛ*/
 
 footer {
 background-color:#29243d;
@@ -163,42 +403,41 @@ font-size: 14px;
 }
 
 .footer-container {
-  max-width: 1100px;
-  margin: 0 auto;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 30px;
+max-width: 1100px;
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+flex-wrap: wrap;
+gap: 30px;
 }
 
-
 .footer-links {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+list-style: none;
+padding: 0;
+margin: 0;
 }
 
 .footer-links li {
-  margin-bottom: 10px;
+margin-bottom: 10px;
 }
 
 footer a {
-  color: #b7abdd;
-  text-decoration: none;
-  transition: color 0.2s ease;
+color: #b7abdd;
+text-decoration: none;
+transition: color 0.2s ease;
 }
 
 footer a:hover {
-  color: #ffffff;
-  text-decoration: underline;
+color: #ffffff;
+text-decoration: underline;
 }
 
 .footer-bottom {
-  max-width: 1100px;
-  margin: 30px auto 0;
-  padding-top: 20px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  text-align: center;
-  color: #8f88a8;
-  font-size: 13px;
+max-width: 1100px;
+margin: 30px auto 0;
+padding-top: 20px;
+border-top: 1px solid rgba(255, 255, 255, 0.1);
+text-align: center;
+color: #8f88a8;
+font-size: 13px;
 }
