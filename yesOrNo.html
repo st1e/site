@@ -19,39 +19,72 @@
 		</header>
 
 		<nav>
-			<ul>
-				<li>
-					<a href="uslugi.html">Услуги</a>
+			<ul class="list">
+				<li class="list-el">
+					<a href="index.html">Главная</a>
 				</li>
 
-				<li>
+				<li class="list-el">
+					<a href="uslugi.html">Уcлуги</a>
+				</li>
+
+				<li class="list-el">
 					<a href="master.html">Мастера</a>
 				</li>
 
-				<li>
+				<li class="list-el">
 					<button type="button">Быстрый разбор</button>
 
-					<ul>
-						<li>
+					<ul class="in-list">
+						<li class="in-list-el">
 							<a href="yesOrNo.html">Да или Нет</a>
 						</li>
-						<li>
+						<li class="in-list-el">
 							<a href="numerology.html">Нумерологический разбор</a>
 						</li>
-						<li>
+						<li class="in-list-el">
 							<a href="horoscope.html">Гороскоп</a>
 						</li>
 					</ul>
 				</li>
 
-				<li>
+				<li class="list-el">
 					<a href="review.html">Отзывы</a>
 				</li>
 			</ul>
 		</nav>
 
 		<main>
-			
+			<div class="fast-container">
+				<h1>Гадание «Да или Нет»</h1>
+				<p class="fast-desc">Мысленно сформулируйте вопрос, на который можно ответить однозначно, и выберите одну из трёх карт ниже.</p>
+
+				<div class="cards-deck">
+					<button type="button" class="tarot-card1" data-card="1">
+						<span class="card-symbol">✦</span>
+						<span class="card-label">Карта I</span>
+					</button>
+					<button type="button" class="tarot-card2" data-card="2">
+						<span class="card-symbol">☾</span>
+						<span class="card-label">Карта II</span>
+					</button>
+					<button type="button" class="tarot-card3" data-card="3">
+						<span class="card-symbol">✧</span>
+						<span class="card-label">Карта III</span>
+					</button>
+				</div>
+
+				<div class="result-box" id="yesno-result">
+					<span class="result-badge">Ответ Вселенной</span>
+					<h2 class="result-title">Функция ещё в разработке</h2>
+					<p class="result-text">Онлайн-гадание скоро станет доступно. Пока вы можете записаться на очный сеанс к нашему специалисту.</p>
+				</div>
+
+				<div class="fast-cta">
+					<p>Хотите разобрать ваш вопрос лично с тарологом?</p>
+					<a href="booking.html" class="cta-btn">Записаться на офлайн-сеанс</a>
+				</div>
+			</div>
 		</main>
 
 		<footer>

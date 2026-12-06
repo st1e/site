@@ -19,41 +19,76 @@
 		</header>
 
 		<nav>
-			<ul>
-				<li>
-					<a href="uslugi.html">Услуги</a>
+			<ul class="list">
+				<li class="list-el">
+					<a href="index.html">Главная</a>
 				</li>
 
-				<li>
+				<li class="list-el">
+					<a href="uslugi.html">Уcлуги</a>
+				</li>
+
+				<li class="list-el">
 					<a href="master.html">Мастера</a>
 				</li>
 
-				<li>
+				<li class="list-el">
 					<button type="button">Быстрый разбор</button>
 
-					<ul>
-						<li>
+					<ul class="in-list">
+						<li class="in-list-el">
 							<a href="yesOrNo.html">Да или Нет</a>
 						</li>
-						<li>
+						<li class="in-list-el">
 							<a href="numerology.html">Нумерологический разбор</a>
 						</li>
-						<li>
+						<li class="in-list-el">
 							<a href="horoscope.html">Гороскоп</a>
 						</li>
 					</ul>
 				</li>
 
-				<li>
+				<li class="list-el">
 					<a href="review.html">Отзывы</a>
 				</li>
 			</ul>
 		</nav>
 
 		<main>
-			
+			<div class="fast-container">
+				<h1>Экспресс-гороскоп на сегодня</h1>
+				<p class="fast-desc">Выберите свой знак зодиака, чтобы получить астрологическую подсказку дня по карьере, отношениям и ресурсу.</p>
+
+				<div class="zodiac-grid">
+					<button type="button" class="zodiac-btn" data-sign="aries">♈ Овен</button>
+					<button type="button" class="zodiac-btn" data-sign="taurus">♉ Телец</button>
+					<button type="button" class="zodiac-btn" data-sign="gemini">♊ Близнецы</button>
+					<button type="button" class="zodiac-btn" data-sign="cancer">♋ Рак</button>
+					<button type="button" class="zodiac-btn" data-sign="leo">♌ Лев</button>
+					<button type="button" class="zodiac-btn" data-sign="virgo">♍ Дева</button>
+					<button type="button" class="zodiac-btn" data-sign="libra">♎ Весы</button>
+					<button type="button" class="zodiac-btn" data-sign="scorpio">♏ Скорпион</button>
+					<button type="button" class="zodiac-btn" data-sign="sagittarius">♐ Стрелец</button>
+					<button type="button" class="zodiac-btn" data-sign="capricorn">♑ Козерог</button>
+					<button type="button" class="zodiac-btn" data-sign="aquarius">♒ Водолей</button>
+					<button type="button" class="zodiac-btn" data-sign="pisces">♓ Рыбы</button>
+				</div>
+
+				<!-- Заглушка под будущий JS-вывод гороскопа -->
+				<div class="result-box" id="horoscope-result">
+					<span class="result-badge">Прогноз дня</span>
+					<h2 class="result-title">Функция ещё в разработке</h2>
+					<p class="result-text">Онлайн-гадание скоро станет доступно. Пока вы можете записаться на очный сеанс к нашему специалисту.</p>
+				</div>
+
+				<div class="fast-cta">
+					<p>Экспресс-прогноз даёт общие тенденции. Для точного анализа нужна ваша натальная карта.</p>
+					<a href="booking.html" class="cta-btn">Записаться к астрологу</a>
+				</div>
+			</div>
 		</main>
-		
+
+
 		<footer>
 			<div class="footer-container">
 
