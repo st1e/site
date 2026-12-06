@@ -5,176 +5,176 @@
 
 
 body {
-margin: 0;
-min-height: 100vh;
-display: flex;
-flex-direction: column;
+	margin: 0;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
 
-background-color: #faf9fc;
-color: #29243d;
+	background-color: #faf9fc;
+	color: #29243d;
 }
 
-/* ШАПКА*/
+		/*ШАПКА*/
 
 header {
-width: 100%;
-height: 100px;
+	width: 100%;
+	height: 100px;
 
-background-image: url("images/img4.png");
-background-size: cover;
-background-repeat: no-repeat;
-background-position: center;
+	background-image: url("images/img4.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
 
-display: flex;
-align-items: center;
-justify-content: space-between;
-padding: 0 30px;
-
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 30px;
 }
 
 .logo {
-width: auto;
-height: 70px;
+	width: auto;
+	height: 70px;
 
-transition: transform 0.2s ease;
+	transition: transform 0.2s ease;
 }
 
 .logo:hover {
-transform: scale(1.05);
+	transform: scale(1.05);
 }
 
 .h-btn {
-padding: 10px 20px;
+	padding: 10px 20px;
 
-background-color: #a18ac4;
-color: #fff;
-text-decoration: none;
-border-radius: 6px;
-font-size: 15px;
+	background-color: #a18ac4;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 6px;
+	font-size: 15px;
 
-transition: background-color 0.2s ease;
+	transition: background-color 0.2s ease;
 }
 
 .h-btn:hover {
-background-color: #b6a3d2;
+	background-color: #7c68a8;
 }
 
-/*НАВИГАЦИЯ*/
+		/*НАВИГАЦИЯ*/
 
 nav {
-padding: 10px 0;
-height: 50px;
-width: 100%;
+	padding: 10px 0;
+	height: 50px;
+	width: 100%;
 
-background-color: #61597f;
+	background-color: #61597f;
 }
 
-nav > ul {
-display: flex;
-flex-direction: row;
-justify-content: space-around;
-align-items: center;
-list-style: none;
-margin: 0;
-padding: 0;
+.list {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-around;
+	align-items: center;
+
+	list-style: none;
+	margin: 0 ;
+	padding: 0;
 }
 
-nav > ul > li {
-position: relative;
+.list-el {
+	position: relative;
 }
 
-nav > ul > li ul {
-position: absolute;
-top: 100%;
-left: 0;
+.in-list {
+	position: absolute;
+	top: 100%;
+	left: 0;
 
-list-style: none;
-margin: 0;
-padding: 5px 0px;
-min-width: 150px;
+	list-style: none;
+	margin: 0;
+	padding: 5px 0px;
+	min-width: 150px;
 
-background-color: #fff;
-box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+	background-color: #fff;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 
-z-index: 10;
-border-radius: 3px;
-overflow: hidden;
-display: none;
+	z-index: 10;
+	border-radius: 3px;
+	overflow: hidden;
+	display: none;
 }
 
-nav > ul > li:hover > ul {
-display: block;
+.list-el:hover > .in-list {
+	display: block;
 }
 
-nav > ul > li ul a {
-display: block;
-padding: 3px 10px;
+.in-list-el a {
+	display: block;
+	padding: 3px 10px;
 
-color: #302943;
-text-decoration: none;
-font-size: 15px;
+	color: #302943;
+	text-decoration: none;
+	font-size: 15px;
 
-transition: background-color 0.2s ease, color 0.2s ease;
+	transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 nav a {
-display: block;
-padding: 3px 7px;
+	display: block;
+	padding: 3px 7px;
 
-color: #fff;
-font-size: 16px;
-text-decoration: none;
+	color: #fff;
+	font-size: 16px;
+	text-decoration: none;
 
-transition: transform 0.2s ease;
+	transition: transform 0.2s ease;
 }
 
 nav a:hover {
-transform: scale(1.07);
+	transform: scale(1.07);
 }
 
-nav > ul > li ul a:hover {
-color: #61597f;
-background-color: #f3f0f6;
-border-radius: 3px;
+.in-list-el a:hover {
+	color: #61597f;
+	background-color: #f3f0f6;
+	border-radius: 3px;
 }
 
 nav button {
-padding: 5px 10px;
-border: none;
+	padding: 5px 10px;
+	border: none;
 
-background-color: transparent;
-color: #fff;
-font-size: 16px;
+	background-color: transparent;
+	color: #fff;
+	font-size: 16px;
 
-cursor: pointer;
-transition: transform 0.2s ease;
+	cursor: pointer;
+	transition: transform 0.2s ease;
 }
 
 nav button:hover {
-transform: scale(1.07);
+	transform: scale(1.07);
 }
 
-/*МЭЙН И ВВЕДЕНИЕ*/
+		/*МЭЙН И ВВЕДЕНИЕ*/
 
 main {
-width: 100%;
-max-width: 1200px;
-margin: 0 auto;
-padding: 40px 20px;
-flex: 1;
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 40px 20px;
+	flex: 1;
 }
 
 h1 {
-font-size: 32px;
-text-align: center;
-color: #29243d;
+	font-size: 32px;
+	text-align: center;
+	color: #29243d;
 
-margin-top: 0;
-margin-bottom: 16px;
+	margin-top: 0;
+	margin-bottom: 16px;
 }
 
 .wtext {
-max-width: 780px;
+	max-width: 780px;
     margin: 0 auto 40px;
     text-align: center;
     line-height: 1.7;
@@ -182,39 +182,35 @@ max-width: 780px;
     color: #4a4363;
 }
 
-/*УСЛУГИ*/
+		/*УСЛУГИ*/
 
 .service {
-display: flex;
-flex-wrap: wrap;
-gap: 24px;
-align-items: stretch;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	align-items: stretch;
 }
 
 .card {
-flex: 1 1 70%;
-display: flex;
-flex-direction: column;
-justify-content: space-between;
-padding: 30px;
+	flex: 1 1 70%;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding: 30px;
 
-background-color: #fff;
-border: 1px solid #e6dff2;
-border-top: 4px solid #a18ac4;
+	background-color: #fff;
+	border: 1px solid #e6dff2;
+	border-top: 4px solid #a18ac4;
 
-border-radius: 14px;
-box-shadow: 0 4px 20px rgba(41, 36, 61, 0.04);
-transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.card:hover {
-box-shadow: 0 8px 24px rgba(97, 89, 127, 0.12);
+	border-radius: 14px;
+	box-shadow: 0 4px 20px rgba(41, 36, 61, 0.2);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 h2 {
-margin: 0 0 14px;
-font-size: 22px;
-color: #29243d;
+	margin: 0 0 14px;
+	font-size: 22px;
+	color: #29243d;
 }
 
 .card p {
@@ -259,53 +255,54 @@ color: #29243d;
     background-color: #61597f;
 }
 
-/*ПОДВАЛ*/
+		/*ПОДВАЛ*/
 
 footer {
-background-color:#29243d;
-color: #b7abdd;
+	background-color:#29243d;
+	color: #b7abdd;
 
-min-height: 150px;
-padding: 10px 20px;
-font-size: 14px;
+	min-height: 150px;
+	padding: 10px 20px;
+	font-size: 14px;
 }
 
 .footer-container {
-max-width: 1100px;
-margin: 0 auto;
-display: flex;
-justify-content: space-between;
-flex-wrap: wrap;
-gap: 30px;
+	max-width: 1100px;
+	margin: 0 auto;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 30px;
 }
 
 .footer-links {
-list-style: none;
-padding: 0;
-margin: 0;
+	list-style: none;
+	padding: 0;
+	margin: 0;
 }
 
 .footer-links li {
-margin-bottom: 10px;
+	margin-bottom: 10px;
 }
 
 footer a {
-color: #b7abdd;
-text-decoration: none;
-transition: color 0.2s ease;
+	color: #b7abdd;
+	text-decoration: none;
+	transition: color 0.2s ease;
 }
 
 footer a:hover {
-color: #ffffff;
-text-decoration: underline;
+	color: #fff;
+	text-decoration: underline;
 }
 
 .footer-bottom {
-max-width: 1100px;
-margin: 30px auto 0;
-padding-top: 20px;
-border-top: 1px solid rgba(255, 255, 255, 0.1);
-text-align: center;
-color: #8f88a8;
-font-size: 13px;
+	max-width: 1100px;
+	margin: 30px auto 0;
+	padding-top: 20px;
+	border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+	text-align: center;
+	color: #8f88a8;
+	font-size: 13px;
 }
