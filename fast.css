@@ -295,3 +295,128 @@ main {
 .cta-btn:hover {
     background-color: #7c68a8;
 }
+
+
+/*АДАРТАЦИЯ ПОТ СМАРТФОНЫ*/
+
+@media (max-width: 768px) {
+
+            /* Заголовки и отступы */
+    main {
+        padding: 25px 12px;
+    }
+
+    .fast-container > h1 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .fast-desc {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 25px;
+    }
+
+            /* Форма ввода (нумерология / вопрос) */
+    .fast-form {
+        padding: 20px 16px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+    }
+
+    .inline-group {
+        flex-direction: column; 
+        gap: 10px;
+    }
+
+    .fast-form input {
+        font-size: 16px; 
+        padding: 12px;
+    }
+
+    .fast-btn {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
+
+            /*Колода карт(Да / Нет)*/
+
+    .cards-deck {
+        gap: 10px;
+        margin-bottom: 25px;
+        flex-wrap: nowrap;
+    }
+
+    .tarot-card1,
+    .tarot-card2,
+    .tarot-card3 {
+        width: auto;
+        flex: 1 1 33.33%; 
+        height: 160px;   
+        gap: 8px;
+        border-radius: 10px;
+        padding: 8px;
+        text-align: center;
+    }
+
+    .card-symbol {
+        font-size: 28px;
+    }
+
+    .card-label {
+        font-size: 12px;
+        letter-spacing: 0.5px;
+    }
+
+            /*Сетка знаков зодиака (Гороскоп)*/
+
+    .zodiac-grid {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 10px;
+        margin-bottom: 25px;
+    }
+
+    .zodiac-btn {
+        padding: 14px 8px;
+        font-size: 15px;
+    }
+
+            /*Блок результата*/
+
+    .result-box {
+        padding: 22px 16px;
+        margin-bottom: 25px;
+        border-radius: 12px;
+    }
+
+    .result-title {
+        font-size: 21px;
+        margin-bottom: 10px;
+    }
+
+    .result-text {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+        /*Призыв к записи*/
+
+    .fast-cta {
+        padding: 24px 16px;
+        border-radius: 12px;
+    }
+
+    .fast-cta p {
+        font-size: 15px;
+        line-height: 1.5;
+        margin-bottom: 16px;
+    }
+
+    .cta-btn {
+        display: block;
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 15px;
+    }
+}
