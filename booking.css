@@ -1,10 +1,4 @@
-﻿
-* {
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
-
-body {
+﻿body {
     margin: 0;
     min-height: 100vh;
     display: flex;
@@ -12,146 +6,6 @@ body {
 
     background-color: #faf9fc;
     color: #29243d;
-}
-
-		/*ШАПКА*/
-
-header {
-	width: 100%;
-	height: 100px;
-
-	background-image: url("images/img4.png");
-	background-size: cover;
-	background-repeat: no-repeat;
-	background-position: center;
-
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	padding: 0 30px;
-}
-
-.logo {
-	width: auto;
-	height: 70px;
-
-	transition: transform 0.2s ease;
-}
-
-.logo:hover {
-	transform: scale(1.05);
-}
-
-.h-btn {
-	padding: 10px 20px;
-
-	background-color: #a18ac4;
-	color: #fff;
-	text-decoration: none;
-	border-radius: 6px;
-	font-size: 15px;
-
-	transition: background-color 0.2s ease;
-}
-
-.h-btn:hover {
-	background-color: #7c68a8;
-}
-
-		/*НАВИГАЦИЯ*/
-
-nav {
-	padding: 10px 0;
-	height: 50px;
-	width: 100%;
-
-	background-color: #61597f;
-}
-
-.list {
-	display: flex;
-	flex-direction: row;
-	justify-content: space-around;
-	align-items: center;
-
-	list-style: none;
-	margin: 0 ;
-	padding: 0;
-}
-
-.list-el {
-	position: relative;
-}
-
-.in-list {
-	position: absolute;
-	top: 100%;
-	left: 0;
-
-	list-style: none;
-	margin: 0;
-	padding: 5px 0px;
-	min-width: 150px;
-
-	background-color: #fff;
-	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-
-	z-index: 10;
-	border-radius: 3px;
-	overflow: hidden;
-	display: none;
-}
-
-.list-el:hover > .in-list {
-	display: block;
-}
-
-.in-list-el a {
-	display: block;
-	padding: 3px 10px;
-
-	color: #302943;
-	text-decoration: none;
-	font-size: 15px;
-
-	transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-nav a {
-	display: block;
-	padding: 3px 7px;
-
-	color: #fff;
-	font-size: 16px;
-	text-decoration: none;
-
-	transition: transform 0.2s ease;
-}
-
-nav a:hover {
-	transform: scale(1.07);
-}
-
-.in-list-el a:hover {
-	color: #61597f;
-	background-color: #f3f0f6;
-	border-radius: 3px;
-}
-
-nav button {
-	padding: 5px 10px;
-	border: none;
-
-	background-color: transparent;
-	color: #fff;
-	font-size: 16px;
-
-	cursor: pointer;
-	transition: transform 0.2s ease;
-}
-
-nav button:hover {
-	transform: scale(1.07);
 }
 
         /*МЭЙН*/
@@ -280,54 +134,65 @@ textarea:focus {
     background-color: #61597f;
 }
 
-        /*ПОДВАЛ*/
 
-footer {
-    background-color:#29243d;
-    color: #b7abdd;
+/*АДАПТАЦИЯ ПОД СМАРТФОНЫ*/
 
-    min-height: 150px;
-    padding: 10px 20px;
-    font-size: 14px;
-}
+@media (max-width: 768px) {
 
-.footer-container {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 30px;
-}
+            /*МЭЙН*/
 
-.footer-links {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-}
+    main {
+        padding: 25px 12px;
+    }
 
-.footer-links li {
-    margin-bottom: 10px;
-}
+    main > p {
+        padding: 14px 16px;
+        margin-bottom: 20px;
+        font-size: 14px;
+        line-height: 1.5;
+    }
 
-footer a {
-    color: #b7abdd;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
+            /*ФОРМА*/
 
-footer a:hover {
-    color: #fff;
-    text-decoration: underline;
-}
+    form {
+        padding: 20px 14px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        gap: 18px;
+    }
 
-.footer-bottom {
-    max-width: 1100px;
-    margin: 30px auto 0;
-    padding-top: 20px;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    fieldset {
+        padding: 16px 14px 18px;
+        border-radius: 10px;
+    }
 
-    text-align: center;
-    color: #8f88a8;
-    font-size: 13px;
+    legend {
+        font-size: 16px;
+        padding: 0 6px;
+    }
+
+    label {
+        margin-top: 14px;
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+        padding: 12px;
+        min-height: 46px;
+    }
+   
+    .datetime-row {
+        flex-direction: column;
+        gap: 14px;
+        margin-top: 14px;
+    }
+
+    .submit {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 16px;
+    }
 }
