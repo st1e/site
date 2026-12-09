@@ -136,7 +136,7 @@ main {
 
 .tarot-card1 {
     background-image: linear-gradient( rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), 
-	url("images/card1.png");
+	url("../images/card1.png");
 
 	background-size: cover;
 	background-repeat: no-repeat;
@@ -145,7 +145,7 @@ main {
 
 .tarot-card2 {
     background-image: linear-gradient( rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), 
-	url("images/card2.png");
+	url("../images/card2.png");
 
 	background-size: cover;
 	background-repeat: no-repeat;
@@ -154,7 +154,7 @@ main {
 
 .tarot-card3 {
     background-image: linear-gradient( rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.2)), 
-	url("images/card3.png");
+	url("../images/card3.png");
 
 	background-size: cover;
 	background-repeat: no-repeat;
@@ -259,7 +259,7 @@ main {
     padding: 28px 30px;
 
     background-image: linear-gradient( rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2)), 
-	url("images/back2.png");
+	url("../images/back2.png");
 
 	background-size: cover;
 	background-repeat: no-repeat;
